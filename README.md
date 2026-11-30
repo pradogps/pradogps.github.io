@@ -10,7 +10,7 @@ Site publicado em **https://pradogps.github.io**, hospedado gratuitamente pelo G
 
 ## Livro *Introdução ao Software R*
 
-A pasta `intro-r/` contém a versão publicada do livro *Introdução ao Software R: guia básico para aplicações em Saúde Pública*, disponível em **https://pradogps.github.io/intro-r/**. Esses arquivos são gerados automaticamente pelo Quarto a partir do projeto `IntroR` (pasta `_book/`) e não devem ser editados à mão: as alterações são feitas nos arquivos `.qmd` do projeto, e a pasta é substituída a cada nova publicação.
+A pasta `intro-r/` contém a versão publicada do livro *Introdução ao Software R: guia básico para aplicações em Epidemiologia*, disponível em **https://pradogps.github.io/intro-r/**. Esses arquivos são gerados automaticamente pelo Quarto a partir do projeto `IntroR` (pasta `_book/`) e não devem ser editados à mão: as alterações são feitas nos arquivos `.qmd` do projeto, e a pasta é substituída a cada nova publicação.
 
 ## Arquivos
 
